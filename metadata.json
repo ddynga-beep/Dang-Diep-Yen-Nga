@@ -1,0 +1,10 @@
+{
+  "name": "Remix: AI Virtual Hairstyle Salon",
+  "description": "Trò chơi giải trí tạo kiểu tóc ảo bằng AI. Cho phép thử hàng chục kiểu tóc trendy, phân tích khuôn mặt bằng AI, nhuộm tóc nhiều màu sắc và nhận lời khuyên tạo mẫu từ Stylist AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
